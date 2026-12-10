@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "cachix/install-nix-action",
+    "synced_tag": "v32.1.0",
+    "synced_commit": "382a9ed9481c7c1f94f68b72ef105b3417c73877",
+    "archived": false
+  }
+}

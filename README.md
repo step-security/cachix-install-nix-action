@@ -1,0 +1,1 @@
+# cachix-install-nix-action
